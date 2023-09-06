@@ -1,1 +1,0 @@
-[Proposal Slides](https://github.com/UQdeco3500/CapableU/Adulting101_DesignProposal.pdf)
