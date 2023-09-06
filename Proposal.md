@@ -1,1 +1,1 @@
-[Proposal](/Adulting101_DesignProposal.pdf)
+[Proposal](Adulting101_DesignProposal.pdf)
