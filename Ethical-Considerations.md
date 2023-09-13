@@ -1,3 +1,5 @@
 > As practitioners who develop technologies that will impact the context in which it is introduced, it is important to consider the ethical risks, implications, and potential impacts of the work you produce. To this end, teams are asked throughout the design process, to consider their work through the lens of the Ethics for Interaction Design framework (Loke & Matthews, 2020) and the potential ethical risks in the project being adopted widely. Teams should provide, on a dedicated WIKI page, their assessment of the ethical risks and implications of their project. The resources at Ethics for Designers (www.ethicsfordesigners.com) may assist in this process – in particular the Ethical Disclaimer canvas will assist.
 
 ***
+
+![img_3031_720](https://github.com/UQdeco3500/CapableU/assets/56662498/519e90e9-1532-4e8d-bf7a-b35402a6003a)
