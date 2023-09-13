@@ -205,3 +205,26 @@ Interviewer: One last question, if you encounter issues while cooking, how do yo
 
 > Tom: Typically, I attempt to troubleshoot the issue on my own. However, if I'm really stuck, I'll turn to my roommates or friends for advice or look up solutions on the internet. Learning to cook is a process of trial and error, and as long as I gain experience from mistakes, it's all good.
 
+***
+###John
+Hi John, we're conducting a survey on student diets and would like to invite you for an interview is that okay? Uh, yes uh, go ahead.
+First of all I'd like to start by telling you a little bit about my project, our project, we're hoping to provide students away from home. Providing meaningful collaborative cooking, we hope to help users eliminate unhealthy eating habits through design and support the tangible interactions of shared cooking. First of all, I'd like to start by getting a little bit of background on you, where do you currently live?
+> Uh, I'm currently living alone, uh, I live alone. And then, uh. That's it, and then I'm currently living in South Bank.
+Uh, and do you cook?
+> Uh, yeah, I can, uh, I can, uh, I can cook some simple meals.
+And when did you first learn to cook? And how did you learn to cook?
+> I learned to cook at home before I left the country. When I was at my parents' house, I could cook simple things like noodles. Then after I went abroad, I could only cook noodles at first, I could cook instant noodles or some instant food products, but later on, because.... Just eating those things will definitely feel not enough nutrition. Then I started to think about how to cook. Of course there are times when I will often go out to eat, and then if you eat out to eat what delicious meal, delicious dishes ah, I will also be home to do.
+Uh, how do you usually learn how to cook these things?
+> Well, I usually just search for recipes online, I will just open the browser, and then for example, I want to learn tomato scrambled eggs, then I will just search for tomato scrambled eggs in that browser, and then he will give me a lot of help, I will know how to do it.
+So do you cook every day now? What kind of cooking do you usually charge a preference for, what kind of cooking?
+> I don't really cook very often, maybe because after all, I have to take care of my studies now, and a lot of times I just want to, ah, eat more quickly, so I now, uh. I prefer fast food, such as sandwiches and so on, I will buy a big bag of bread, ready to go at home, and then prepare some ah, inside the sandwiches need ingredients, and then after making the sandwiches is relatively quick to eat.
+Uh, okay, so let's talk about how you usually prepare. A meal, like where do you get the recipes, where do you buy the food? What's the preparation process like?
+> If I'm preparing a meal formally, I usually want to invite my friends to come over to my house and we'll cook together or something. So I usually talk to my friends first. What do you want to eat, what do you want to prepare, and then according to what you want to eat, then we will do the division of labor ah. My friend ah Tony, he prefers cold food like salads, so usually he will prepare salads and fruit bowls for everyone. And then I'm better at making soups, so I'll prepare soups for ah friends. Then when we have a dinner plan, we make a menu and a shopping list, and then we go buy the ingredients we need separately, and then when it's our appointed time, they come to my house or we go to another friend's house together. But when I'm eating alone I don't like to cook food that takes too much time, sometimes I just buy ready-to-eat food and eat it.
+Okay, so are you confident in cooking? What do you usually do to solve problems in cooking?
+> Well, I'm pretty confident in cooking if it's something I've done often, but if it's something I've never done before or if it's something difficult, I'm not as confident, hmm. When I have problems in cooking, uh, usually I don't have any problems, but if I do, then I just look up recipes online, and sometimes I'll just ask someone else to help me with this. For example, when I'm cooking with my friend, I don't know how to handle chicken, I don't know how to pick that bone off. My friend is better at it, so he'll just kick the bones off the chicken for me.
+Oh, okay, what do you think is the most difficult thing in plate making?
+> Um, I think the most difficult thing in cooking ah, uh. I actually. Actually, I think the most difficult thing is that you have to make sure that you don't fall behind on every step that you take when you're handling food, especially the ones that aren't mentioned in that shoe recipe, like making sure that the dish is dry before you throw it into the pan again or else you're going to splatter the oil so easily that I would hurt myself a lot when I was still a novice cook.
+So what's your best advice to help a friend who's just starting to learn to learn to cook?
+> Uh, students, well, um, well, the advice, I think is, um. Try not to try anything too difficult when you're learning to cook at first, and then start with simple dishes that
+
+***
