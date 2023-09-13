@@ -65,3 +65,58 @@ Would you say you're a more experienced cook than them?
 
 
 ***
+
+### Student 1 (20-year-old)
+
+Hello and thank you for participating in this interview, Student 1. Before we begin, I'd like to mention that this interview will be used for research purposes. Is it okay with you?
+>_Of course, that's perfectly fine._
+
+Great! Now, may I ask where you currently live?
+>_I live in the student dormitory at the school with two other roommates._
+
+
+Were your roommates your choice?
+>_No, the school assigned them randomly when we moved in._
+
+So, you weren't familiar with each other initially?
+>_That's right, but we became friends quite quickly._
+
+Wow, that's great. Making friends at a new school is a pleasant experience. Do you often hang out together?
+>_Certainly, but they also have their friends, so I usually prefer doing things alone. Occasionally, my roommates and I go shopping together at the supermarket or take a bus to eat out somewhere nice!_
+
+That sounds nice. It allows you to enjoy your time and spend time with your roommates. Which supermarket do you usually go to?
+>_We shop at the supermarkets near the school. There's a small street nearby where we can find all the daily necessities, and they also have fresh fruits and vegetables. I think most of the residents here shop at those supermarkets, too._
+
+That's convenient. Is shopping easy for you?
+>_It only takes about ten minutes to walk to that street. Shopping is convenient, and I like exploring the supermarket when I have free time. Besides, there are restaurants along that street, so if I don't feel like eating at the cafeteria, I'll choose to have something different there._
+
+That's great. So, do you usually eat at the school cafeteria?
+>_Yes, because it's my first semester, and most of the new students at our university choose to eat at the school cafeteria. We have several restaurants, and the food is delicious and varied, so I usually dine at the school cafeteria._
+
+That's impressive, and it's certainly convenient. Apart from dining out, have you tried cooking on your own?
+>_Yes, occasionally, but since we often go out to eat, I made plans with my roommates to eat at restaurants. I'm not skilled at cooking, and our dormitory building only has a shared kitchen on the ground floor, right next to the lounge, where students like to hang out. I'm not a big fan of crowded places, and they make me a bit nervous, haha._
+
+I see. Have you ever used that communal kitchen?
+>_I've used the microwave in the kitchen to heat sandwiches, but my roommate has used the kitchen to cook. She made a delicious chicken and green pepper stir-fry!_
+
+Your roommate can cook? That's cool!
+>_Yes, she's always been good at cooking, but she rarely uses the communal kitchen because it's often too crowded and noisy._
+
+So, she prefers to cook in a quieter place?
+>_That's right, and the fridge in the communal kitchen is always filled with food packed in bags with names on them. There's hardly any space to store ingredients, so she rarely cooks there._
+
+That's understandable. A lack of ingredients can be a challenge for enjoyable cooking.
+>_Exactly, and the last time I tried to learn how to cook with her, we almost set off the fire alarm in the kitchen because I accidentally burned the eggs, which produced a lot of smoke!_
+
+Oh my! So, is that one of the reasons you've been avoiding the kitchen?
+>_Yes!_
+
+If you had someone guiding you step by step, would you be willing to try cooking again?
+>_If someone were there to watch my cooking process closely, I could learn to stir-fry!_
+
+Thank you very much for your cooperation, Student 1. I appreciate it! Have a wonderful day!
+>_Thank you, D. You too!_
+
+***
+
+
