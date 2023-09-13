@@ -159,7 +159,7 @@ Thank you very much for sharing, Student 2. I hope you and your roommate continu
 
 ***
 
-Interview 1: Sarah's Cooking Experience in Brisbane Student Apartment
+### Sarah's Cooking Experience in Brisbane Student Apartment
 
 Interviewer: Hello, Sarah! First, we'd like to know about your cooking situation in your Brisbane student apartment. Do you cook often?
 
@@ -183,7 +183,7 @@ Interviewer: One last question, if you encounter issues while cooking, how do yo
 
 ***
 
-Interview 2: Tom's Cooking Experience in Brisbane Shared Apartment
+### Tom's Cooking Experience in Brisbane Shared Apartment
 
 Interviewer: Hi, Tom! We heard you recently arrived in Brisbane and are living in a shared apartment. Do you cook often?
 
