@@ -20,5 +20,7 @@
 
 ## User Interviews - [Data](https://github.com/UQdeco3500/CapableU/wiki/User-Interviews)
 As a starting point for our discovery, we decided to begin with conducting a series of interviews with people in our domain. The intentions behind this was to understand the space we were designing for better. Questions were mostly around the shared environment most people lived in, and their current relationships with cooking and eating.
+
 From these interviews, we learned that the dynamics within shared living environments varied to a higher degree than we had thought. Some households were very social and seemed very receptive to our design idea, others however were much more anti-social and presented a number of issues we hadn't considered. We also learned that there was a very broad range of concerns around cooking and things people wanted to learn.
+
 Based on these interviews we developed a group of scenarios to help us better evaluate our design back to these previously-unconsidered aspects of our domain.
