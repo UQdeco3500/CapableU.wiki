@@ -68,7 +68,7 @@ Would you say you're a more experienced cook than them?
 
 ### Student 1 (20-year-old)
 
-Hello and thank you for participating in this interview, Student 1. Before we begin, I'd like to mention that this interview will be used for research purposes. Is it okay with you?
+Hello, and thank you for participating in this interview, Student 1. Before we begin, I'd like to mention that this interview will be used for research purposes. Is it okay with you?
 >_Of course, that's perfectly fine._
 
 Great! Now, may I ask where you currently live?
@@ -100,7 +100,7 @@ I see. Have you ever used that communal kitchen?
 >_I've used the microwave in the kitchen to heat sandwiches, but my roommate has used the kitchen to cook. She made a delicious chicken and green pepper stir-fry!_
 
 Your roommate can cook? That's cool!
->_Yes, she's always been good at cooking, but she rarely uses the communal kitchen because it's often too crowded and noisy._
+>_Yes, she's always been good at cooking but rarely uses the communal kitchen because it's often too crowded and noisy._
 
 So, she prefers to cook in a quieter place?
 >_That's right, and the fridge in the communal kitchen is always filled with food packed in bags with names on them. There's hardly any space to store ingredients, so she rarely cooks there._
@@ -131,10 +131,10 @@ Did you choose your roommate yourself?
 >_Yes, my roommate and I were classmates in high school, so we chose to apply for the dorm together._
 
 It's fortunate to have a familiar roommate. What activities do you often do together on campus?
->_Yes, we often have meals together in the cafeteria, attend classes together, and enjoy studying in the campus library or taking walks in nearby parks._
+>_Yes, we often have meals in the cafeteria, attend classes together, and enjoy studying in the campus library or walking in nearby parks._
 
 It sounds like you have a fulfilling time together. Besides eating in the cafeteria, do you ever try cooking in your dorm?
->_Yes, we occasionally cook simple meals in the dorm, especially on weekends. We've equipped ourselves with some essential kitchen tools and ingredients and prepared homemade dishes._
+>_Yes, we occasionally cook simple meals in the dorm, especially on weekends. We've equipped ourselves with essential kitchen tools and ingredients and prepared homemade dishes._
 
 Do you have any special cooking techniques that you use?
 >_We're not very skilled at cooking, but we follow online recipes step by step. Sometimes, we get confused about how much seasoning to add, but we've become more proficient._
@@ -146,13 +146,13 @@ That's a challenge, but you'll improve with practice. What's your favorite part 
 >_My favorite part is learning to cook and trying new foods. Even though we sometimes face challenges, the whole process is a lot of fun, and it's satisfying to taste the delicious dishes we make ourselves._
 
 Thank you for sharing, Student 2. Your dormitory collaboration and cooking experiences sound interesting. I want to dive deeper into your culinary adventures. Do you have any exciting or challenging stories, like difficulties sourcing ingredients?
->_Certainly, there was one time when we wanted to try a new recipe, so we found a delicious recipe online. We made a list of the required ingredients and went to the supermarket to buy them. However, when we were at the supermarket looking for specific components, we encountered some problems. Some parts were either unavailable that season or not common in our area. In the end, we spent a lot of time realizing that we couldn't find all the necessary ingredients and had to change our plans and opt for another recipe with more readily available ingredients._
+>_Certainly, there was one time when we wanted to try a new recipe, so we found a delicious recipe online. We made a list of the required ingredients and went to the supermarket to buy them. However, when we were at the supermarket looking for specific components, we encountered some problems. Some parts were either unavailable that season or not common in our area. Ultimately, we spent a lot of time realizing that we couldn't find all the necessary ingredients and had to change our plans and opt for another recipe with more readily available ingredients._
 
 That sounds like a challenge; sourcing ingredients can sometimes get complicated. How do you typically decide on recipes? Is it a joint decision or one person's responsibility?
 >_Usually, we discuss and decide on recipes together. We browse different recipe websites or apps and then make a joint decision based on our tastes and ingredient availability. Sometimes, we choose based on our mood for the day or the freshness of the ingredients. The process is also fun as we share our preferences and expectations for different foods._
 
 It sounds like a lot of fun, and your collaborative approach works well. Do you think these cooking and recipe adventures with your roommate have strengthened your friendship?
->_Absolutely, these experiences have enhanced our friendship. Cooking together not only helps us understand each other's preferences and habits better but also fosters deeper communication. Overcoming cooking challenges together has made us more in sync and united. These moments have become cherished memories and have strengthened our bond of friendship._
+>_Absolutely, these experiences have enhanced our friendship. Cooking together helps us understand each other's preferences and habits better and fosters deeper communication. Overcoming cooking challenges together has made us more in sync and united. These moments have become cherished memories and have strengthened our bond of friendship._
 
 Thank you very much for sharing, Student 2. I hope you and your roommate continue to enjoy your cooking adventures and have a wonderful time in college! Have a nice day!
 >_Thank you!_
@@ -240,5 +240,35 @@ Oh, okay, what do you think is the most difficult thing in plate making?
 
 So what's your best advice to help a friend who's just starting to learn to learn to cook?
 >Uh, students, well, um, well, the advice, I think is, um. Try not to try anything too difficult when you're learning to cook at first, and then start with simple dishes that
+
+***
+### Student 3(20-year-old)
+
+Interviewer: Hello, thank you very much for your participation. Our interview dialogue data will be used in a research paper, but it will not display any of your personal information. May I continue with the questions?
+>Student 3: Of course, you can continue with the questions.
+
+Interviewer: First, could you tell us where you currently live? Do you have roommates, or do you have a kitchen?
+>Student 3: I currently live in a student apartment, which is a 20-minute drive from the school. I rented a single room because I enjoy being alone. My single room has a simple cooking area, so you could consider that my kitchen.
+
+Interviewer: I see. Did you choose to live independently right after leaving home?
+>Student 3: Yes, I did. I felt that living on my own was a good way to learn independence, such as acquiring various life skills and solving problems on my own.
+
+Interviewer: That's impressive. Do you feel you have adapted well to this independent living?
+>Student 3: Yes, I have always considered myself good at handling things, even when I first left home to live in a different environment. I quickly learned various life skills, and I think Google is a great learning tool for everyone. I can search for any unclear questions at any time, like how to cook.
+
+Interviewer: That's really great. Could you tell us if you encountered any troubles or difficulties while learning to cook?
+>Student 3: It would probably be in choosing recipes. Although I'm willing to try any interesting recipes, the availability of ingredients sometimes limits my choices. So, I downloaded a cooking app that recommends recipes based on key ingredients.
+
+Interviewer: This cooking app sounds convenient. Could you provide more details about it?
+>Student 3: Certainly. This app provides visual and textual descriptions for each step, making it very intuitive. However, there are also some areas for improvement, such as the accuracy of certain seasonings, which often confuses me. But these seasoning issues only affect the taste to some extent, so it's within my acceptable range. Besides, I feel it's a bit unnecessary to ask others for help with these minor issues.
+
+Interviewer: You mentioned that you're not very good at asking others for detailed information. If it's online, do you feel more comfortable receiving advice through comments?
+>Student 3: Yes, if it's online and I can receive advice through comments, I would feel more at ease. I just need to check other people's responses, and it's simple and convenient.
+
+Interviewer: Thank you very much for sharing this information; it's very helpful for our research. Is there anything else you would like to add?
+>Student 3: You're welcome. I find learning to cook a very interesting process, and although there are challenges at times, I feel like I have many opportunities to try different cuisines, which makes life more colorful.
+
+Interviewer: Thank you very much! Have a great day!
+>Student 3: Thank you, and I wish you a wonderful day too.
 
 ***
