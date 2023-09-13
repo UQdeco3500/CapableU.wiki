@@ -159,3 +159,49 @@ Thank you very much for sharing, Student 2. I hope you and your roommate continu
 
 ***
 
+Interview 1: Sarah's Cooking Experience in Brisbane Student Apartment
+
+Interviewer: Hello, Sarah! First, we'd like to know about your cooking situation in your Brisbane student apartment. Do you cook often?
+
+> Sarah: Hi there! Yes, I do cook regularly. I find eating out to be expensive, and cooking at home allows me better control over my diet.
+
+Interviewer: Are you good at cooking?
+
+> Sarah: I'm not a gourmet chef, but I can prepare some basic dishes, and since coming here, I've learned many new cooking techniques.
+
+Interviewer: While cooking, do you interact or communicate with your roommates?
+
+> Sarah: Yes, sometimes we cook together, which helps save time and share ingredients. It's also a great social opportunity where we exchange cuisines from different cultures.
+
+Interviewer: Interesting! Where do you typically find recipes?
+
+> Sarah: I often search for recipes on the internet, using cooking apps, or watching cooking videos on YouTube. Occasionally, I ask family and friends for their homemade recipes.
+
+Interviewer: One last question, if you encounter issues while cooking, how do you usually solve them?
+
+> Sarah: Typically, I try to troubleshoot on my own, but if I'm stumped, I'll seek help from my roommates or friends. Everyone is quite willing to support each other, so problem-solving isn't too challenging.
+
+***
+
+Interview 2: Tom's Cooking Experience in Brisbane Shared Apartment
+
+Interviewer: Hi, Tom! We heard you recently arrived in Brisbane and are living in a shared apartment. Do you cook often?
+
+> Tom: Hi there! Yes, I do cook frequently. I find cooking at home to be more budget-friendly than dining out, and it allows me to tailor meals to my taste.
+
+Interviewer: Are you skilled at cooking?
+
+> Tom: I'm not particularly skilled, but I can prepare some basic dishes. Since coming here, I've also picked up some new cooking skills.
+
+Interviewer: While cooking, do you interact or communicate with your roommates?
+
+> Tom: Sometimes, I cook with my roommates, which allows us to share meals and strengthen our friendships. However, there are times when I enjoy the solitude of cooking alone.
+
+Interviewer: Fascinating! Where do you usually find recipes?
+
+> Tom: I often search for recipes on the internet, where there are plenty of cooking websites and apps with various recipes to choose from. I also ask family and friends for some home-cooked recipe ideas.
+
+Interviewer: One last question, if you encounter issues while cooking, how do you typically resolve them?
+
+> Tom: Typically, I attempt to troubleshoot the issue on my own. However, if I'm really stuck, I'll turn to my roommates or friends for advice or look up solutions on the internet. Learning to cook is a process of trial and error, and as long as I gain experience from mistakes, it's all good.
+
