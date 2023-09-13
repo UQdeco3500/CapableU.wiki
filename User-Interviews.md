@@ -201,9 +201,12 @@ Interviewer: Fascinating! Where do you usually find recipes?
 
 > Tom: I often search for recipes on the internet, where there are plenty of cooking websites and apps with various recipes to choose from. I also ask family and friends for some home-cooked recipe ideas.
 
+Interviewer: What difficulties do you encounter when cooking
+> Tom: Sometimes, ingredients that require some cooking are hard to find in the supermarket. More often than not, I have to go to several supermarkets to find the ingredients I want. There are some ingredients that are not used very often, but the portions are too large, so I have to waste a lot of them, and they take up a lot of space.
+
 Interviewer: One last question, if you encounter issues while cooking, how do you typically resolve them?
 
-> Tom: Typically, I attempt to troubleshoot the issue on my own. However, if I'm really stuck, I'll turn to my roommates or friends for advice or look up solutions on the internet. Learning to cook is a process of trial and error, and as long as I gain experience from mistakes, it's all good.
+> Tom: Typically, I attempt to troubleshoot the issue on my own. However, if I'm really stuck, I'll turn to my roommates or friends for advice or look up solutions on the internet. I check social media to see where certain ingredients are available or ask roommates or classmates. 
 
 ***
 ### John
