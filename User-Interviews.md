@@ -155,7 +155,7 @@ It sounds like a lot of fun, and your collaborative approach works well. Do you 
 >_Absolutely, these experiences have enhanced our friendship. Cooking together not only helps us understand each other's preferences and habits better but also fosters deeper communication. Overcoming cooking challenges together has made us more in sync and united. These moments have become cherished memories and have strengthened our bond of friendship._
 
 Thank you very much for sharing, Student 2. I hope you and your roommate continue to enjoy your cooking adventures and have a wonderful time in college! Have a nice day!
->_Thank you! _
+>_Thank you!_
 
 ***
 
