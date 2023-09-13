@@ -119,4 +119,43 @@ Thank you very much for your cooperation, Student 1. I appreciate it! Have a won
 
 ***
 
+### Student 2(19-year-old)
+
+Hello, thank you very much for participating. Our interview conversation will be recorded, but it won't involve any personal information about you. May I proceed?
+>_Of course, no problem._
+
+Can you tell me where you're currently living?
+>_I live in the university dormitory with a roommate._
+
+Did you choose your roommate yourself?
+>_Yes, my roommate and I were classmates in high school, so we chose to apply for the dorm together._
+
+It's fortunate to have a familiar roommate. What activities do you often do together on campus?
+>_Yes, we often have meals together in the cafeteria, attend classes together, and enjoy studying in the campus library or taking walks in nearby parks._
+
+It sounds like you have a fulfilling time together. Besides eating in the cafeteria, do you ever try cooking in your dorm?
+>_Yes, we occasionally cook simple meals in the dorm, especially on weekends. We've equipped ourselves with some essential kitchen tools and ingredients and prepared homemade dishes._
+
+Do you have any special cooking techniques that you use?
+>_We're not very skilled at cooking, but we follow online recipes step by step. Sometimes, we get confused about how much seasoning to add, but we've become more proficient._
+
+Yes, cooking takes practice. Have you encountered any challenges while cooking?
+>_One of the biggest challenges is getting the right timing and heat. Sometimes, our stir-frying gets too greasy, or we cook things too long, resulting in less tasty food. Additionally, we often struggle with not knowing how much seasoning to add and sometimes experiment with different proportions until we find the taste we like._
+
+That's a challenge, but you'll improve with practice. What's your favorite part of university life?
+>_My favorite part is learning to cook and trying new foods. Even though we sometimes face challenges, the whole process is a lot of fun, and it's satisfying to taste the delicious dishes we make ourselves._
+
+Thank you for sharing, Student 2. Your dormitory collaboration and cooking experiences sound interesting. I want to dive deeper into your culinary adventures. Do you have any exciting or challenging stories, like difficulties sourcing ingredients?
+>_Certainly, there was one time when we wanted to try a new recipe, so we found a delicious recipe online. We made a list of the required ingredients and went to the supermarket to buy them. However, when we were at the supermarket looking for specific components, we encountered some problems. Some parts were either unavailable that season or not common in our area. In the end, we spent a lot of time realizing that we couldn't find all the necessary ingredients and had to change our plans and opt for another recipe with more readily available ingredients._
+
+That sounds like a challenge; sourcing ingredients can sometimes get complicated. How do you typically decide on recipes? Is it a joint decision or one person's responsibility?
+>_Usually, we discuss and decide on recipes together. We browse different recipe websites or apps and then make a joint decision based on our tastes and ingredient availability. Sometimes, we choose based on our mood for the day or the freshness of the ingredients. The process is also fun as we share our preferences and expectations for different foods._
+
+It sounds like a lot of fun, and your collaborative approach works well. Do you think these cooking and recipe adventures with your roommate have strengthened your friendship?
+>_Absolutely, these experiences have enhanced our friendship. Cooking together not only helps us understand each other's preferences and habits better but also fosters deeper communication. Overcoming cooking challenges together has made us more in sync and united. These moments have become cherished memories and have strengthened our bond of friendship._
+
+Thank you very much for sharing, Student 2. I hope you and your roommate continue to enjoy your cooking adventures and have a wonderful time in college! Have a nice day!
+>_Thank you! _
+
+***
 
