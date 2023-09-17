@@ -305,3 +305,33 @@ And then what's your best advice to help a friend who's just starting to learn h
 >Well, I think the most difficult thing in cooking for newbies is having a bad handle on the amount of seasoning, right, and when you look at some recipes, you'll see that it tells you that you need three grams of salt for this dish, but the truth is that you don't know exactly how much three grams of salt is, and after all, not everyone has one in their house. Weigher. Ugh. So whenever this happens the novice may get confused. Even looking at the recipe you can't get an answer. I think this is the time when the help of a mother or a friend is much needed. They can tell you exactly if you have the right amount of salt in your hand. I don't think this is something that electronic recipes can replace. When I cook with my friends I often ask my friends for their opinion. Like is it okay to put this much in? They will just tell me yes or no. That way I have a clear idea of the amount of food.
 
 Okay, thank you for your participation.
+
+
+***
+###Lucy
+Hi Lucy, we're conducting a survey on the diets of students in Yoon, and we'd like to invite you for an interview. Is that okay?
+>Sure.
+
+Okay, first of all I'd like to start by telling you a little bit about our domain, our project hopes to provide meaningful collaborative cooking for students away from home, and we want to design it to help users eliminate unhealthy eating habits and to support tangible interactions for shared cooking. So, first of all I'd like to start by asking you a little bit about your background, uh, where are you currently living?
+>I'm living with my boyfriend right now, the two of us in an apartment in South Bank.
+
+What a blessing. Do you cook?
+>I can cook in a basic way, but my boyfriend is a very good cook.
+
+When did you first learn to cook and how did you learn to cook?
+>I learned after I came to Brisbane to study. He learned to cook very early, when he was at home with his parents, he could cook for the family, I heard that a lot of Cantonese boys learn to cook very early.
+
+So do you guys cook every day? What kind of uh cooking do you usually have a preference for?
+>Yes, we cook every day, it saves us a lot of money, restaurants are too expensive. There are not many good restaurants in Brisbane. Usually we prefer to cook Chinese food, but mainly my boyfriend does it because he's better at it than I am, and I usually make salads or simple food.
+
+Okay, so let's talk about how you usually prepare. Where do you get your recipes, where do you buy your food? What's the preparation process like?
+>I'm a foodie, but I'm not picky, I eat whatever my boyfriend cooks. He likes to research new dishes and he often has a collection of recipes on his phone. We have a weekly shopping trip, he will list out the week's menu in advance, and correspondingly list out the required ingredients. We would go shopping according to the shopping list, which saved us a lot of energy and money. I am responsible for collecting all kinds of discount information. Do you know that many supermarkets will update the discounted items on Wednesday? I will organize this information for us to try to purchase! This is really, really helpful to us. Every time we buy groceries, we will also do some scientific pre-processing, such as freezing and storing some fruits, separating some vegetables and so on! I found this storage knowledge by reading other people's blogs online.
+
+That was really helpful!
+Are you confident in your cooking? What do you usually do to solve problems in cooking?
+>I'm an average cook on my own, but I have my boyfriend who always helps me. When we cook together he shows me what to do and what not to do by hand.
+
+What do you think is the most difficult thing about cooking?
+>I think the most difficult thing is some complicated cooking methods, most of the dishes just need simple chopping and heating, but some special dishes need very troublesome processes, which can't be solved at all by simply reading the recipes. You'd better find an experienced person to take you when you start learning how to cook, he will teach you a lot of tricks, even the simplest chopping, an experienced person will do better than a novice.
+
+Okay, thanks for your participation.
