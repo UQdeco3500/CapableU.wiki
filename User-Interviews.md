@@ -272,3 +272,36 @@ Interviewer: Thank you very much! Have a great day!
 >Student 3: Thank you, and I wish you a wonderful day too.
 
 ***
+### Alex
+
+Hi Alex, we're conducting a survey on student diets and would like to invite you for an interview is that okay?
+Is that okay?
+>Okay, let me start by telling you about our project, which hopes to provide meaningful collaborative cooking for students away from home. We hope to help users eliminate uncontested and unhealthy eating habits and support the tangible interactions of shared cooking through design. 
+
+Uh, first I'd like to start by getting a little background on you. What is your current residence?
+>Uh, I'm currently living in a student apartment, me and the other three people share an apartment, we're in a quadruple room 
+
+oh, which student residence do you live in? 
+>I'm in the UPC.
+
+Uh, I was wondering if you can cook?
+>Yes, I do and I'm quite good at it, so when did you learn to cook and how did you learn to cook?
+I learned to cook when I first came to Brisbane three years ago, well, I can't say I didn't know how to cook at all. I can't say I didn't know how to cook, but at that time I could just simply cook the food, and then as I slowly got to this side of the world, and then living on my own I started to learn how to cook, and then now I have a few specialties.
+
+Oh, so do you cook every day now? What uh type of cooking do you usually prefer?
+>I don't really cook every day, but I do cook quite often, about three to four times a week, and I like to cook. Chinese food, because I'm Chinese, so I like to cook stir-fry stuff too. My specialty is, uh, chicken with potatoes.
+
+Oh, that's great, let's talk about how you usually prepare a meal. Like where do you get your recipes, where do you shop for groceries? What's the preparation process like?
+>I usually have a habit of bookmarking recipes, when I see dishes I'm interested in on social media like Tiktok I'll put them in my favorites and then when I'm about to cook I'll open my favorites and check them out. Once I've decided what I'm going to cook I'll go out and do my shopping, I usually just go to the sub-superstore and wws next to my student apartment to get my groceries. I don't usually stock up at home, I always prefer fresh vegetables and meat. The cooking process is to follow the recipes and learn how to cook. If it's particularly good, I'll take photos of them and share them with my friends.
+
+So are you confident in cooking? Or what do you usually do to solve the problems you encounter in cooking?
+>Uh, sorry, I don't really know what you mean, what do you mean by problems encountered in cooking?
+
+Oh, I mean, uh, for example if you can't knead or use some tools in cooking, how do you solve it?
+>There are no things that I can't solve while cooking, but if there are things that I really don't know how to do, like I can't knead the dough when making dumplings, I can't ferment the flour, I usually call my mom and ask her. Of course for some difficult operations, even if you do it once or twice you still fail, I ask some friends over here to help me show me how to do it on the spot.
+
+That's great, and that's what I usually do. So what do you think is the most difficult thing about cooking?
+And then what's your best advice to help a friend who's just starting to learn how to cook?
+>Well, I think the most difficult thing in cooking for newbies is having a bad handle on the amount of seasoning, right, and when you look at some recipes, you'll see that it tells you that you need three grams of salt for this dish, but the truth is that you don't know exactly how much three grams of salt is, and after all, not everyone has one in their house. Weigher. Ugh. So whenever this happens the novice may get confused. Even looking at the recipe you can't get an answer. I think this is the time when the help of a mother or a friend is much needed. They can tell you exactly if you have the right amount of salt in your hand. I don't think this is something that electronic recipes can replace. When I cook with my friends I often ask my friends for their opinion. Like is it okay to put this much in? They will just tell me yes or no. That way I have a clear idea of the amount of food.
+
+Okay, thank you for your participation.
