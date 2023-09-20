@@ -26,3 +26,7 @@ From these interviews, we learned that the dynamics within shared living environ
 
 Based on these interviews we developed a group of scenarios to help us better evaluate our design back to these previously-unconsidered aspects of our domain.
 
+## User Profiles and Personas - [Data](https://github.com/UQdeco3500/CapableU/wiki/USER-PERSONAS-%E2%80%90-data)
+User persona summary: 
+Having conducted our interviews, we found that despite the users being within the same domain, each had different values and needs that would need to be considered in our design process. In creating user profiles, we found patterns within the values of each user, thus allowing us to streamline our design process and incorporate key features that we can then go on to test with our low fidelity prototypes. 
+
