@@ -1,1 +1,0 @@
-From conducting user interviews we wanted to create users profiles/personas in order to highlight the specific needs and values that the different users within our domain have and need to be accommodated for when designing. 
