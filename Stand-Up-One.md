@@ -11,6 +11,7 @@ Where we are:
 
 Where we are going: 
 - Re-evaluation of user values and needs 
+- Creation of user profiles/personas
 - Narrowing down key features for the interface 
 - Testing with users to see how they may navigate the system and to see if there are any other gaps or needs to fill
 
