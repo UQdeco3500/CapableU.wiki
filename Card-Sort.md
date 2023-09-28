@@ -32,6 +32,39 @@
 8. Scheduling
 9. Allergen Information
 
+### Immogen 
+1. Allergen Information 
+2. Scheduling 
+3. Recipe View 
+4. Photos 
+5. Recipe Comments 
+6. House Noticeboard 
+7. Profiles 
+8. Profile Tagging 
+9. Recipe Recommendations 
+
+### Lani 
+1. Allergen Information 
+2. Profiles
+3. Recipe View 
+4. House Noticeboard 
+5. Scheduling 
+6. Photos 
+7. Recipe Recommendations 
+8. Profile Tagging 
+9. Recipe Comments 
+
+### Cooper 
+1. House Noticeboard 
+2. Allergen Information 
+3. Recipe View 
+4. Photos 
+5. Recipe Recommendations 
+6. Profiles 
+7. Profile Tagging 
+8. Recipe Comments 
+9. Scheduling 
+
 
 
 
