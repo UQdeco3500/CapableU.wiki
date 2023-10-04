@@ -18,3 +18,25 @@ In her second year of studying, Maddi felt like it was time to move out and stre
 Maddi mostly finds recipes on social media’s (TikTok and Instagram) as these short video tutorials provide enough detail for her to follow along, and are simple enough that she doesn’t feel confused or lost when cooking. However, she hates how she constantly has to look at her phone to view the recipe - the small screen when cooking is incredibly frustrating for her and makes the experience more annoying than intended. She doesn’t want to have to separate out the recipe by writing it out onto a notes page or piece of paper as she feels this is a waste of time, but would love a way to project it into the space so she can clearly see the recipe and steps to follow. 
 
 Another thing Maddi and her flatmate struggle with is trying to keep each other up to date with their movements for the week - as they try to share cooking/dinner times, but don’t use the same calendar interface. They sometimes put sticky notes on the fridge, but don’t love the aesthetic of the rushed writing and sticky notes that are holding on for dear life. They would love to have a way to see all the information in one place, either through quickly inputting it onto a sticky note or uploading it via their phone - a digital house calendar they can have fleeting glances at in passing. 
+
+
+### _JORDAN_
+
+Jordan lives in a common share house with 5 other students. The shared living environment is very relaxed, Jordan considers themself friends with everyone and they are regularly social together.
+
+While everyone in the house tends to eat at different times, they regularly spend time together in the kitchen and will generally be in the same areas of the house. Shared meals are common, both eating together and sharing leftover meals from the fridge.
+
+In their house, a Messenger group chat is the primary method of organising and communicating household information, however less important things like a council letter might just get pinned to the fridge for everyone to see.
+
+Jordan has relatively strong cooking skills, but often struggles to find people to eat with. They are comfortable sharing their skills with the house and will often cook meals for others.
+
+
+### _ALEX_
+
+Alex lives in a 4-bedroom student accommodation apartment. The dynamic between each resident is very minimal, they tend not to talk often, nor do they spend time together socially.
+
+Due to having a small kitchen and shared space, Alex tends to avoid coming out of their room when the kitchen is in use. Everyone in the house tends to buy and use their own ingredients, use their own utensils, and cook their own food, shared cooking and eating is practically non-existent.
+
+Due to the minimal social interactions between the residents, they don’t have a use for any communication between themselves. As they’re in a commercial accomodation building, they do receive emails and messages from the management occasionally, but it is always individual.
+
+Alex does not have much experience cooking, so their meals tend to be quick, simple, and often pre-prepared. They have seen other people in the house cook more complex meals, but they’ve never asked to be involved nor learned anything from them.
