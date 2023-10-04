@@ -15,6 +15,8 @@
 ***
 
 # Summary
+> CapableU is a piece of technology born out of the way many students who have recently moved out of home and are now adapting to living independently struggle to navigate the kitchen and social spaces within a share house. We propose a piece of technology that allows users to upload a recipe of their choice onto an interface that encourages collaboration whilst also providing a digital noticeboard as such for households. 
+
 
 # Process
 
