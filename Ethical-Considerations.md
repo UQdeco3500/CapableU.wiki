@@ -17,6 +17,8 @@
 * Secure hardware and networks
   * Creating a secure network that is safe for users to share their data on without too needing to have concern about their privacy or security. We won’t be adding a camera to our device, however users will have the option to upload images from their device, but what they choose to upload is out of our scope of responsibility. 
 
+* Creating a piece of technology that is as environmentally sustainable and responsible as possible 
+
 ### _WHAT OUR BRAND AND DEVICE WOULD **NOT** BE RESPONSIBLE FOR_
 
 * Users partaking or conducting inappropriate, predatory, uncivilised or harassment styles of behaviour. 
