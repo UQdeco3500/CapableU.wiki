@@ -37,3 +37,8 @@
 
 * Any user ignoring healthcare, professional advice about dietary needs/requirements.  
 
+
+
+TO CONSIDER 
+Data collected and uploaded, all that kinda thing 
+
