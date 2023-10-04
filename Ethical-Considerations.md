@@ -5,17 +5,17 @@
 ### _WHAT OUR BRAND AND DEVICE WOULD BE RESPONSIBLE FOR_
 
 * Accessibility and access:
-**  Somebody being added to the online house that isn’t physically apart of the physical house and having the option to have that person removed (if they choose to remove them or not is up to the user and out of our scope of responsibility) 
+ * *  Somebody being added to the online house that isn’t physically apart of the physical house and having the option to have that person removed (if they choose to remove them or not is up to the user and out of our scope of responsibility) 
 
 * Blocking/banning of users 
-** Providing a ‘report’ function, which allows users to potentially restrict, prevent or stop inappropriate behaviour. 
+ * * Providing a ‘report’ function, which allows users to potentially restrict, prevent or stop inappropriate behaviour. 
 
 * User information and safety instructions 
 
 * Providing user support for interface and professional questions 
 
 * Secure hardware and networks 
-** Creating a secure network that is safe for users to share their data on without too needing to have concern about their privacy or security. We won’t be adding a camera to our device, however users will have the option to upload images from their device, but what they choose to upload is out of our scope of responsibility. 
+ * * Creating a secure network that is safe for users to share their data on without too needing to have concern about their privacy or security. We won’t be adding a camera to our device, however users will have the option to upload images from their device, but what they choose to upload is out of our scope of responsibility. 
 
 ### _WHAT OUR BRAND AND DEVICE WOULD **NOT** BE RESPONSIBLE FOR_
 
