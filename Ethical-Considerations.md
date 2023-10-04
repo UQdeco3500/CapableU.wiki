@@ -5,7 +5,7 @@
 ### _WHAT OUR BRAND AND DEVICE WOULD BE RESPONSIBLE FOR_
 
 * Accessibility and access
-> Somebody being added to the online house that isn’t physically apart of the physical house and having the option to have that person removed (if they choose to remove them or not is up to the user and out of our scope of responsibility) 
+* * Somebody being added to the online house that isn’t physically apart of the physical house and having the option to have that person removed (if they choose to remove them or not is up to the user and out of our scope of responsibility) 
 
 * Blocking/banning of users
 > Providing a ‘report’ function, which allows users to potentially restrict, prevent or stop inappropriate behaviour. 
