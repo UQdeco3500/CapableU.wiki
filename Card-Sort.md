@@ -65,7 +65,15 @@
 8. Recipe Comments 
 9. Scheduling 
 
-
+###Emily
+1. House Noticeboard
+2. Scheduling
+3. Allergen Information
+4. Photos
+5. Recipe View
+6. Profiles
+7. Profile Tagging
+8. Recipe Recommendations
 
 
 
