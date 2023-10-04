@@ -2,4 +2,37 @@
 
 ***
 
+*** _WHAT OUR BRAND AND DEVICE WOULD BE RESPONSIBLE FOR_
+
+* Accessibility and access:
+* *  Somebody being added to the online house that isn’t physically apart of the physical house and having the option to have that person removed (if they choose to remove them or not is up to the user and out of our scope of responsibility) 
+
+* Blocking/banning of users 
+* * Providing a ‘report’ function, which allows users to potentially restrict, prevent or stop inappropriate behaviour. 
+
+* User information and safety instructions 
+
+* Providing user support for interface and professional questions 
+
+* Secure hardware and networks 
+* * Creating a secure network that is safe for users to share their data on without too needing to have concern about their privacy or security. We won’t be adding a camera to our device, however users will have the option to upload images from their device, but what they choose to upload is out of our scope of responsibility. 
+
+*** _WHAT OUR BRAND AND DEVICE WOULD **NOT** BE RESPONSIBLE FOR_
+
+* Users partaking or conducting inappropriate, predatory, uncivilised or harassment styles of behaviour. 
+
+* Allergic reactions to recipes as the user is responsible for any and all food consumed. 
+
+* Food poisoning through buying poor ingredients or not cooking food properly 
+
+* The damage of appliances 
+
+* Any damage (physically, mentally, emotionally or environmentally) caused when cooking 
+
+* Any shared comments or recommendations from other users 
+
+* The sharing of unsolicited or inappropriate images or profane language 
+
+* Any user ignoring healthcare, professional advice about dietary needs/requirements.  
+
 ![img_3031_720](https://github.com/UQdeco3500/CapableU/assets/56662498/519e90e9-1532-4e8d-bf7a-b35402a6003a)
