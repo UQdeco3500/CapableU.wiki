@@ -34,3 +34,5 @@ Having conducted our interviews, we found that despite the users being within th
 
 ## Card Sort - [Data](https://github.com/UQdeco3500/CapableU/wiki/Card-Sort)
 To refine and prioritise our feature set for development, we performed a series of card sort activities with our users in our domain. The intent was to understand the importance of different key features and to determine which to prioritise in our prototype development.
+
+# Future Considerations 
