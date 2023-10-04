@@ -37,4 +37,4 @@ To refine and prioritise our feature set for development, we performed a series 
 
 # Future Considerations 
 
-## [Future design considerations and implications](https://github.com/UQdeco3500/CapableU/wiki/Future-design-implications-and-considerations) 
+## [Future design implications and considerations](https://github.com/UQdeco3500/CapableU/wiki/Future-design-implications-and-considerations) 
