@@ -1,0 +1,1 @@
+Breaking down the social and mobile qualities our device offers 
