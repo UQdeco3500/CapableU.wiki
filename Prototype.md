@@ -5,7 +5,7 @@ https://www.figma.com/file/grtZut7TpC4IfhmHn9ew0f/DECO3500-Prototype?type=design
 
 This is our draft, which describes the basic functionality of our project. This draft helped us conduct the first round of user testing, which was designed to let users understand the basic functionality of our project.
 
-### Low-fidelity prototype
+### _Low-fidelity prototype_
 https://www.figma.com/file/grtZut7TpC4IfhmHn9ew0f/DECO3500-Prototype?type=design&node-id=0%3A1&mode=design&t=c1PnkYSDJfxY7ANq-1
 
 *Definition:
