@@ -75,6 +75,29 @@
 7. Profile Tagging
 8. Recipe Recommendations
 
+### Lin
+1. Scheduling
+2. House Noticeboard
+3. Recipe Recommendations
+4. Allergen Information
+5. Photos
+6. Recipe View
+7. Profiles
+8. Profile Tagging
+
+###Jungle
+1. Scheduling 
+2. Allergen Information 
+3. Recipe Recommendations 
+4. Recipe Comments 
+5. House Noticeboard 
+6. Recipe View 
+7. Photos 
+8. Profiles 
+9. Profile Tagging 
+
+
+
 
 
 
