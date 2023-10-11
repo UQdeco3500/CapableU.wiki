@@ -8,7 +8,7 @@ This is our draft, which describes the basic functionality of our project. This 
 ### Low-fidelity prototype
 https://www.figma.com/file/3QZmmx61bAreUHJZ7il1AS/CapableU-Low-Fi-Prototype?type=design&node-id=0%3A1&mode=design&t=QC4mRWpk3TLRjU7A-1
 
-## Interaction Flow
+### Interaction Flow
 https://www.figma.com/file/3QZmmx61bAreUHJZ7il1AS/CapableU-Low-Fi-Prototype?type=design&node-id=0%3A1&mode=design&t=sAL1jFKXP7lcjgEQ-1
 
 Definition:
