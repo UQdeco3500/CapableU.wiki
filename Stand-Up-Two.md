@@ -17,3 +17,7 @@ What we need to do:
 * promotional material 
 * conference poster 
 * report 
+
+Allocation of work: 
+* logo 
+* promotional material 
