@@ -11,3 +11,9 @@ What we’ve done:
 * storyboards 
 * established the functionality of our high fidelity prototype (probably around 50-60% of the way there with that one) 
 
+
+What we need to do: 
+* low fidelity prototype user testing [everyone do one test wed 11 OCT] 
+* promotional material 
+* conference poster 
+* report 
