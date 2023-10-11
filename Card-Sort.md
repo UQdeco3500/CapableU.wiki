@@ -85,7 +85,7 @@
 7. Profiles
 8. Profile Tagging
 
-###Jungle
+### Jungle
 1. Scheduling 
 2. Allergen Information 
 3. Recipe Recommendations 
