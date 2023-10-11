@@ -21,6 +21,8 @@
 # Process & Data Collection
 >
 
+### [Breaking down the core course concept’s ](https://github.com/UQdeco3500/CapableU/wiki/Breaking-it-down)
+
 ### [User Interviews](https://github.com/UQdeco3500/CapableU/wiki/User-Interviews)
 As a starting point for our discovery, we decided to begin with conducting a series of interviews with people in our domain. The intentions behind this was to understand the space we were designing for better. Questions were mostly around the shared environment most people lived in, and their current relationships with cooking and eating.
 
@@ -35,8 +37,6 @@ Having conducted our interviews, we found that despite the users being within th
 
 ### [Card Sort](https://github.com/UQdeco3500/CapableU/wiki/Card-Sort)
 To refine and prioritise our feature set for development, we performed a series of card sort activities with our users in our domain. The intent was to understand the importance of different key features and to determine which to prioritise in our prototype development.
-
-### [Core course concept’s - a breakdown](https://github.com/UQdeco3500/CapableU/wiki/Breaking-it-down)
 
 ### [Data Review & Analysis](https://github.com/UQdeco3500/CapableU/wiki/Data-Review-&-Analysis)
 
