@@ -18,10 +18,10 @@
 > CapableU is a piece of technology born out of the way many students who have recently moved out of home and are now adapting to living independently struggle to navigate the kitchen and social spaces within a share house. We propose a piece of technology that allows users to upload a recipe of their choice onto an interface that encourages collaboration whilst also providing a digital noticeboard as such for households. 
 
 
-# Process
+# Process & Data Collection
 >
 
-## User Interviews - [Data](https://github.com/UQdeco3500/CapableU/wiki/User-Interviews)
+### [User Interviews](https://github.com/UQdeco3500/CapableU/wiki/User-Interviews)
 As a starting point for our discovery, we decided to begin with conducting a series of interviews with people in our domain. The intentions behind this was to understand the space we were designing for better. Questions were mostly around the shared environment most people lived in, and their current relationships with cooking and eating.
 
 User Interviews summary: 
@@ -29,16 +29,16 @@ From these interviews, we learned that the dynamics within shared living environ
 
 Based on these interviews we developed a group of scenarios to help us better evaluate our design back to these previously-unconsidered aspects of our domain.
 
-## User Profiles and Personas - [Data](https://github.com/UQdeco3500/CapableU/wiki/USER-PERSONAS-%E2%80%90-data)
+### [User Profiles and Personas](https://github.com/UQdeco3500/CapableU/wiki/USER-PERSONAS-%E2%80%90-data)
 User persona summary: 
 Having conducted our interviews, we found that despite the users being within the same domain, each had different values and needs that would need to be considered in our design process. In creating user profiles, we found patterns within the values of each user, thus allowing us to streamline our design process and incorporate key features that we can then go on to test with our low fidelity prototypes. 
 
-## Card Sort - [Data](https://github.com/UQdeco3500/CapableU/wiki/Card-Sort)
+### [Card Sort](https://github.com/UQdeco3500/CapableU/wiki/Card-Sort)
 To refine and prioritise our feature set for development, we performed a series of card sort activities with our users in our domain. The intent was to understand the importance of different key features and to determine which to prioritise in our prototype development.
 
-## Concept review - [breaking down the core concepts](https://github.com/UQdeco3500/CapableU/wiki/Breaking-it-down)
+### [Core course concept’s - a breakdown](https://github.com/UQdeco3500/CapableU/wiki/Breaking-it-down)
 
-## [Data Review & Analysis](https://github.com/UQdeco3500/CapableU/wiki/Data-Review-&-Analysis)
+### [Data Review & Analysis](https://github.com/UQdeco3500/CapableU/wiki/Data-Review-&-Analysis)
 
 # Future Considerations 
 
