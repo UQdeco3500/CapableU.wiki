@@ -32,7 +32,7 @@ _**Social Board Interface Feedback:**_
 
 **Observations:**
 
-Lori generally grasped the functions during use and would often nod in agreement. She would exhibit a puzzled facial expression when she had questions or concerns. After receiving explanations, she would engage in deeper discussions and provide specific examples and suggestions.`
+`Lori generally grasped the functions during use and would often nod in agreement. She would exhibit a puzzled facial expression when she had questions or concerns. After receiving explanations, she would engage in deeper discussions and provide specific examples and suggestions.`
 
 
 ***
