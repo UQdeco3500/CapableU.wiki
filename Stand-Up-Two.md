@@ -3,8 +3,9 @@
 ***
 
 
-**Stand up #2**
-- what we’ve done: 
+Stand up #2 
+
+What we’ve done: 
 * user testing completed - the user persona’s, interviews, card sort and low fidelity evaluation 
 * low fidelity prototype 
 * storyboards 
