@@ -1,4 +1,4 @@
-**Lori, a 23-year-old shared living student, using the low-fidelity prototype "CapableU"**
+### **Lori, a 23-year-old shared living student, using the low-fidelity prototype "CapableU"**
 
 _**QR Code Interface Feedback:**_
 
