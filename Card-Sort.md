@@ -1,4 +1,6 @@
 # Card Sort User Testing Results
+## Ranking Visualization
+https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/CardSortRank.jpeg
 ### Jewel
 1. House Notice Board
 2. Photos
