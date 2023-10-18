@@ -46,3 +46,30 @@ _**Interviewer: Do you find the icon content clear?**_
 _**Interviewer: Do you think the layout, button interactions, and color choices are reasonable?**_
 
 * Lori: The interface layout is relatively standard and easy to understand. However, there is a need for additional guidance buttons when transitioning from the Recipe Detail interface to the Annotation interface. Additionally, the change in recipe size when entering the Annotation interface may feel disorienting. The overall warm color scheme is reasonable, as warm colors can enhance appetite. Adding coffee colors as a background base might improve the interface's texture.
+
+***
+
+User testing observation records
+Observation time: October 11, 2023
+Observer: Congxiao Zhou
+Observed: Katherine
+Observation location: Teacher
+
+describe
+The tester introduced participants to the basic background of the project.
+"Our project is a system that helps students who have just left home learn to cook. The main target users of our project are students who have just left home and do not know how to cook and live in shared housing. We hope to promote communication between roommates in shared housing. Communication helps everyone share cooking together and helps the oil pot learn more cooking skills.”
+Participants expressed understanding and recognition of this context.
+
+Testers introduced participants to the basic functionality of the prototype.
+"The prototype currently has three main functions: sharing menus, adding comments and sharing results. In addition, you can also express interest in the menus shared by others and join them."
+
+Testers asked participants to complete the following tasks
+1. Share new menu
+2. Join others’ menu
+3.Add comments
+4. Share cooking results
+
+For the first task, the user spent a lot of time understanding the QR code. The user repeatedly tried to tap the add icon to add the menu instead of scanning the QR code.
+For the second task, the user kept trying to click on the recipe, trying to find any icon or place on the recipe details page that represented an addition.
+In the third task, the user successfully found the correct way to add it, but was still confused about the icon.
+In the fourth task, the user spent too much time identifying the icon of the function, but successfully added the image after opening the relevant interface.
