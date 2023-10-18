@@ -3,6 +3,7 @@ From conducting user interviews we wanted to create users profiles/personas in o
 ## USER PROFILE 1 
 
 ### _CHARLOTTE_ 
+![CHARLOTTE’s Storyboard](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/CHARLOTTE%E2%80%99s%20Storyboard.jpg)
 
 Charlotte has recently moved out of home in rural Queensland to Brisbane for both work and study opportunities. She works and studies full time and is extremely active (going to the gym and playing sport) thus leading an active and quite a healthy lifestyle. 
 
@@ -12,6 +13,7 @@ Now living in a new share house, with people who have now become friends, Charlo
 
 
 ### _MADDI_
+![MADDI’s Storyboard](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/MADDI%E2%80%99s%20Storyboard.jpg)
 
 In her second year of studying, Maddi felt like it was time to move out and stretch her wings - giving this whole adulting thing a go. Moving into a share house with a friend, neither girls really knew how to cook particularly well. With minimal experience in the kitchen due to having had a few mishaps previously when cooking, Maddi had to learn how to properly cook and navigate the kitchen. Working out what ingredients she likes to cook with, the time she likes to spend cooking whilst trying to work out cooking and kitchen schedules with her flat mate. 
 
@@ -21,6 +23,7 @@ Another thing Maddi and her flatmate struggle with is trying to keep each other 
 
 
 ### _JORDAN_
+![JORDAN’S Storyboard ](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/JORDAN%E2%80%99S%20Storyboard%20.png)
 
 Jordan lives in a common share house with 5 other students. The shared living environment is very relaxed, Jordan considers themself friends with everyone and they are regularly social together.
 
@@ -32,6 +35,7 @@ Jordan has relatively strong cooking skills, but often struggles to find people 
 
 
 ### _ALEX_
+![ALEX’S Storyboard ](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/ALEX%E2%80%99S%20Storyboard%20.png)
 
 Alex lives in a 4-bedroom student accommodation apartment. The dynamic between each resident is very minimal, they tend not to talk often, nor do they spend time together socially.
 
