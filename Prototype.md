@@ -1,15 +1,16 @@
 # Prototype Documentation
 This page describes the components of the prototype, and how to reproduce an demo the experience.
 ### Sketch
-https://www.figma.com/file/grtZut7TpC4IfhmHn9ew0f/DECO3500-Prototype?type=design&node-id=0%3A1&mode=design&t=c1PnkYSDJfxY7ANq-1
+![Sketch](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/sketch.png)
 
 This is our draft, which describes the basic functionality of our project. This draft helped us conduct the first round of user testing, which was designed to let users understand the basic functionality of our project.
 
 ### Low-fidelity prototype
-https://www.figma.com/file/3QZmmx61bAreUHJZ7il1AS/CapableU-Low-Fi-Prototype?type=design&node-id=0%3A1&mode=design&t=QC4mRWpk3TLRjU7A-1
+![Low-fidelity prototype](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/Low-fidelity%20prototype.png)
+![Low-fidelity prototype style reference](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/Low-fidelity%20prototype%20style%20reference.png)
 
 ### Interaction Flow
-https://www.figma.com/file/3QZmmx61bAreUHJZ7il1AS/CapableU-Low-Fi-Prototype?type=design&node-id=0%3A1&mode=design&t=sAL1jFKXP7lcjgEQ-1
+![Interaction flow chart](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/Interaction%20flow%20chart.png)
 
 Definition:
 
