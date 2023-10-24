@@ -2,6 +2,18 @@
 
 ***
 
+# Ethical Considerations
+
+We recognise that like any product, our proposed design will have ethical implications, and a number of unethical use cases. We analyse here those implications, and define what we will take responsibility for through our design.
+
+## Intent
+
+Disregarding misuse, our design intends on being a catalyst for conversation, a tool for collaboration, and a highlight for celebration. We aim to provide a resource to our users which allows them to unlock potential. To that end, the concrete action involved in the use of our product is intentionally very ill-defined. We want users to find ways to use our product that suit them and their household best. User analysis told us that the shared kitchen environment is used is such varied ways across different households, that for us to narrow our focus on one use case would be to narrow its efficacy across different households.
+
+## Responsibility
+
+The result of our intent is that giving users flexibility inevitably results in 'freedom' to misuse the product. Below you'll find a number of unethical uses we have defined, and which we will take responsibility for.
+
 ### _WHAT OUR BRAND AND DEVICE WOULD BE RESPONSIBLE FOR_
 
 * Accessibility and access
