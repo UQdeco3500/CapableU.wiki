@@ -17,7 +17,8 @@
 ## Artefacts
 * Conference Poster
 * Promotional Materials
-* High Fidelity Prototype
+### [High Fidelity Prototype](https://github.com/UQdeco3500/CapableU/wiki/High%E2%80%90Fidelity-Prototype)
+![](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/HF-Busy.png)
 
 # Summary
 CapableU is a piece of technology born out of the way many students who have recently moved out of home and are now adapting to living independently struggle to navigate the kitchen and social spaces within a share house. We propose a piece of technology that allows users to upload a recipe of their choice onto an interface that encourages collaboration whilst also providing a digital noticeboard as such for households. 
@@ -42,7 +43,10 @@ Based on these interviews we developed a group of scenarios to help us better ev
 
 ### [User Profiles and Personas](https://github.com/UQdeco3500/CapableU/wiki/USER-PERSONAS-%E2%80%90-data)
 User persona summary: 
-Having conducted our interviews, we found that despite the users being within the same domain, each had different values and needs that would need to be considered in our design process. In creating user profiles, we found patterns within the values of each user, thus allowing us to streamline our design process and incorporate key features that we can then go on to test with our low fidelity prototypes. 
+Having conducted our interviews, we found that despite the users being within the same domain, each had different values and needs that would need to be considered in our design process. In creating user profiles, we found patterns within the values of each user, thus allowing us to streamline our design process and incorporate key features that we can then go on to test with our low fidelity prototypes.
+
+Our personas were used to define a few scenario storyboards. Below is one of those storyboards.
+![](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/CHARLOTTE’s%20Storyboard.jpg)
 
 ### [Card Sort](https://github.com/UQdeco3500/CapableU/wiki/Card-Sort)
 
@@ -59,4 +63,8 @@ The outcome of this testing meant that we redesigned a lot of functionality in o
 ## [Future design implications and considerations](https://github.com/UQdeco3500/CapableU/wiki/Future-design-implications-and-considerations) 
 
 # Team Summary
-* Lachy Corrie : Prototype Development
+* **Lachy Corrie** : Prototype Development
+* **Sammie Chew** : Documentation
+* **Danny Mei** : Design & User testing
+* **Congxiao Zhou** : Design & User testing
+* **Eve Zheng** : Design & User testing
