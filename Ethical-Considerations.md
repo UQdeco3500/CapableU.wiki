@@ -14,7 +14,7 @@ Disregarding misuse, our design intends on being a catalyst for conversation, a 
 
 The result of our intent is that giving users flexibility inevitably results in 'freedom' to misuse the product. Below you'll find a number of unethical uses we have defined, and which we will take responsibility for.
 
-### _WHAT OUR BRAND AND DEVICE WOULD BE RESPONSIBLE FOR_
+### _What we take responsibility for_
 
 * Accessibility and access
   * Somebody being added to the online house that isn’t physically apart of the physical house and having the option to have that person removed (if they choose to remove them or not is up to the user and out of our scope of responsibility) 
@@ -31,7 +31,7 @@ The result of our intent is that giving users flexibility inevitably results in 
 
 * Creating a piece of technology that is as environmentally sustainable and responsible as possible 
 
-### _WHAT OUR BRAND AND DEVICE WOULD **NOT** BE RESPONSIBLE FOR_
+### _What we DO NOT take responsibility for_
 
 * Users partaking or conducting inappropriate, predatory, uncivilised or harassment styles of behaviour. 
 
