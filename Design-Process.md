@@ -25,7 +25,10 @@ CapableU is a piece of technology born out of the way many students who have rec
 
 # Research
 ## Academic
+[Full details](https://github.com/UQdeco3500/CapableU/wiki/Academic-Research)
 > literature review, finding articles that discussed the importance of eating and forming strong connections in the home environment. We found some papers suggested that this might reduce loneliness among students, which would in turn boost their moods and can help them do better in uni or work spaces. 
+
+As a part of our initial proposal, we went into some academic literature review based on articles compiled by earlier teams in the semester. We focused our research on defining our domain and problem space.
 
 ## User
 > We conducted a range of user research. Initially we conducted user research to find our key user and their core values. We continuously sought feedback from our users in regards to our prototype and ensuring we were designing something useful for them. 
