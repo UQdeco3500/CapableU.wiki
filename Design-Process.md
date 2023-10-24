@@ -14,7 +14,7 @@
 
 ***
 
-# Artefacts
+## Artefacts
 * Conference Poster
 * Promotional Materials
 * High Fidelity Prototype
@@ -22,10 +22,15 @@
 # Summary
 CapableU is a piece of technology born out of the way many students who have recently moved out of home and are now adapting to living independently struggle to navigate the kitchen and social spaces within a share house. We propose a piece of technology that allows users to upload a recipe of their choice onto an interface that encourages collaboration whilst also providing a digital noticeboard as such for households. 
 
-# Process
-## Research
+# Research
+## Academic
+> literature review, finding articles that discussed the importance of eating and forming strong connections in the home environment. We found some papers suggested that this might reduce loneliness among students, which would in turn boost their moods and can help them do better in uni or work spaces. 
 
-### [Breaking down the core course concept’s ](https://github.com/UQdeco3500/CapableU/wiki/Breaking-it-down)
+## User
+> We conducted a range of user research. Initially we conducted user research to find our key user and their core values. We continuously sought feedback from our users in regards to our prototype and ensuring we were designing something useful for them. 
+> We conducted user interviews, with the goal of gaining insight into our users needs and wants which would ultimately shape our domain and design direction. From these interviews, we learned that the dynamics within shared living environments varied to a higher degree than we had thought. Some households were very social and seemed very receptive to our design idea, others however were much more anti-social and presented a number of issues we hadn't considered. We also learned that there was a very broad range of concerns around cooking and things people wanted to learn.
+> From our initial interviews we created user profiles and personas, narrowing down our key users to create a niche design space for us to work within. 
+> From our interviews we discovered that despite many users being apart of the one domain, there was a broad range of needs and values - with many not aligning. Thus, with the user profiles, finding patterns within the values of users was important and allowed us to streamline our design process and incorporate key features that we could use as pillars for our design. 
 
 ### [User Interviews](https://github.com/UQdeco3500/CapableU/wiki/User-Interviews)
 As a starting point for our discovery, we decided to begin with conducting a series of interviews with people in our domain. The intentions behind this was to understand the space we were designing for better. Questions were mostly around the shared environment most people lived in, and their current relationships with cooking and eating.
