@@ -36,7 +36,14 @@ User persona summary:
 Having conducted our interviews, we found that despite the users being within the same domain, each had different values and needs that would need to be considered in our design process. In creating user profiles, we found patterns within the values of each user, thus allowing us to streamline our design process and incorporate key features that we can then go on to test with our low fidelity prototypes. 
 
 ### [Card Sort](https://github.com/UQdeco3500/CapableU/wiki/Card-Sort)
-To refine and prioritise our feature set for development, we performed a series of card sort activities with our users in our domain. The intent was to understand the importance of different key features and to determine which to prioritise in our prototype development.
+
+To refine and prioritise our feature set for development, we performed a series of card sort activities with users in our domain. The intent was to understand the importance of different key features and to determine which to prioritise in our prototype development.
+
+The graph below summarises the results of our testing:
+
+![](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/CardSortRank.jpeg)
+
+The outcome of this testing meant that we redesigned a lot of functionality in our product to leverage the 'notice board' feature. Where previously we considered using distinct views for the different features, we now use 'cards' and allow each card to move around the board freely, giving users the ability to use the board with more flexibility.
 
 ### [Data Review & Analysis](https://github.com/UQdeco3500/CapableU/wiki/Data-Review-&-Analysis)
 
