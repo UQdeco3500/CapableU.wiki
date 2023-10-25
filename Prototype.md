@@ -6,8 +6,8 @@ This page describes the components of the prototype, and how to reproduce an dem
 This is our draft, which describes the basic functionality of our project. This draft helped us conduct the first round of user testing, which was designed to let users understand the basic functionality of our project.
 
 ### Low-fidelity prototype
-![Low-fidelity prototype](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/Low-fidelity%20prototype.png)
-![Low-fidelity prototype style reference](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/Low-fidelity%20prototype%20style%20reference.png)
+![Low-fidelity prototype](https://github.com/UQdeco3500/CapableU/tree/master/wiki/images/LF_prototype/Low-fidelity%20prototype.png)
+![Low-fidelity prototype style reference](https://github.com/UQdeco3500/CapableU/tree/master/wiki/images/LF_prototype/Low-fidelity%20prototype%20style%20reference.png)
 
 ### Interaction Flow
 ![Interaction flow chart](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/Interaction%20flow%20chart.png)
