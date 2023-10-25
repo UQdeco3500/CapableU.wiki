@@ -18,7 +18,6 @@
 ### [Conference Poster](https://github.com/UQdeco3500/CapableU/blob/master/wiki/deco%203500%20poster%20.pdf)
 <img width="1078" alt="Screenshot 2023-10-25 at 12 38 52 pm" src="https://github.com/UQdeco3500/CapableU/assets/56662498/42a62486-e9bc-4237-929d-1f7e6c2382a1">
 
-
 * Promotional Materials
 ### [High Fidelity Prototype](https://github.com/UQdeco3500/CapableU/wiki/High%E2%80%90Fidelity-Prototype)
 ![](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/HF-Busy.png)
@@ -68,18 +67,18 @@ The outcome of this testing meant that we redesigned a lot of functionality in o
 
 # Prototyping & Evaluation
 ## Paper Prototype
-Our first step of prototyping was to develop a very rough sketch/paper prototype of our concept. This occurred before we performed card sorting, so many of the features we felt were important were prioritised in this prototype before being minimised in later ones.
+Our first step of prototyping was to develop a very rough sketch/paper prototype of our concept. This occurred before we performed card sorting, so many of the features we felt were important were prioritised in this prototype before being minimised in later ones. We constantly evaluated this as a group, putting each feature onto a sticky note and dabbled with the layout of the design. We found that at this point, we had so many features and seemed to be adding more - and thus felt the need to stop, and work with our users to identify key features that align with their needs and values. 
 ![](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/paper%204.jpg)
 
 ## Low Fidelity Prototype
-After we had a rough prototype developed, we were able to then begin our initial evaluation. While we did some prototype-independent user research, having a paper prototype allowed us to begin to evaluate user flow, modifying the prominency of different features, and eventually refining the look and feel of our prototype into a low fidelity prototype.
+After we had a rough prototype developed, we were able to then begin our initial evaluation. While we did some prototype-independent user research, having a paper prototype allowed us to begin to evaluate user flow, modifying the prominency of different features, and eventually refining the look and feel of our prototype into a low fidelity prototype. Conducting think aloud user testing meant we received feedback on the spot, allowing us insight into the thought process and the user’s first instincts when looking at the display. Here we found what key elements were confusing or overwhelming for users. Elements such as our icons (which we thought were straight forward) needed to be reconsidered and adjusted. Once these adjustments were made, we would take our updated prototype back to our users to receive more feedback to see if this was better suited for them.  
 
 ![](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/Low-fidelity%20prototype.png)
 
 This stage allowed us to begin evaluating the efficacy of our proposal with users. We performed some interviews with users to understand how the product would fit into their households, and how they would see themselves using it.
 
 ## High Fidelity Prototype
-While some basic functionality had started development very early on, having results come back from testing our low fidelity prototype then informed out 
+With some basic functionality, we started our development very early on. Results come back from testing our low fidelity prototype which then informed our development. From icons to layout, to the interactive flow, we found that users provided valuable feedback through the think aloud methods - when prompted about ‘what would be your first point of interaction’ or ‘what do you want to do next’ we were able to constantly adapt our prototype to fit their natural instincts. 
 
 ## [Future design implications and considerations](https://github.com/UQdeco3500/CapableU/wiki/Future-design-implications-and-considerations) 
 
