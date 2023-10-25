@@ -15,7 +15,10 @@
 ***
 
 ## Artefacts
-* Conference Poster
+### [Conference Poster](https://github.com/UQdeco3500/CapableU/blob/master/wiki/deco%203500%20poster%20.pdf)
+<img width="1078" alt="Screenshot 2023-10-25 at 12 38 52 pm" src="https://github.com/UQdeco3500/CapableU/assets/56662498/42a62486-e9bc-4237-929d-1f7e6c2382a1">
+
+
 * Promotional Materials
 ### [High Fidelity Prototype](https://github.com/UQdeco3500/CapableU/wiki/High%E2%80%90Fidelity-Prototype)
 ![](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/HF-Busy.png)
