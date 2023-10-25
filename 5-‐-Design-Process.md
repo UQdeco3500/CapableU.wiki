@@ -84,8 +84,8 @@ While some basic functionality had started development very early on, having res
 ## [Future design implications and considerations](https://github.com/UQdeco3500/CapableU/wiki/Future-design-implications-and-considerations) 
 
 # Team Summary
-* **Lachy Corrie** : Prototype Development
-* **Sammie Chew** : Documentation
+* **Lachy Corrie** : Prototype Development & Documentation
+* **Sammie Chew** : Documentation & Ideation
 * **Danny Mei** : Design & User testing
 * **Congxiao Zhou** : Design & User testing
 * **Eve Zheng** : Design & User testing
