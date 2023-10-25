@@ -63,6 +63,21 @@ The outcome of this testing meant that we redesigned a lot of functionality in o
 
 ### [Data Review & Analysis](https://github.com/UQdeco3500/CapableU/wiki/Data-Review-&-Analysis)
 
+# Prototyping & Evaluation
+## Paper Prototype
+Our first step of prototyping was to develop a very rough sketch/paper prototype of our concept. This occurred before we performed card sorting, so many of the features we felt were important were prioritised in this prototype before being minimised in later ones.
+![](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/paper%204.jpg)
+
+## Low Fidelity Prototype
+After we had a rough prototype developed, we were able to then begin our initial evaluation. While we did some prototype-independent user research, having a paper prototype allowed us to begin to evaluate user flow, modifying the prominency of different features, and eventually refining the look and feel of our prototype into a low fidelity prototype.
+
+![](https://github.com/UQdeco3500/CapableU/blob/master/wiki/images/Low-fidelity%20prototype.png)
+
+This stage allowed us to begin evaluating the efficacy of our proposal with users. We performed some interviews with users to understand how the product would fit into their households, and how they would see themselves using it.
+
+## High Fidelity Prototype
+While some basic functionality had started development very early on, having results come back from testing our low fidelity prototype then informed out 
+
 ## [Future design implications and considerations](https://github.com/UQdeco3500/CapableU/wiki/Future-design-implications-and-considerations) 
 
 # Team Summary
