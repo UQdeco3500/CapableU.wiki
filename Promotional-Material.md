@@ -13,3 +13,6 @@ Scenario:
 * In summary, Alex seamlessly integrated into his roommates' social circle through the use of the Capable-U device, establishing friendships and adding enjoyment to his college life. This scenario highlights the positive role of technology in facilitating social interactions and enhancing independent living skills.
 ![](https://github.com/UQdeco3500/CapableU/blob/5e0521bb6e1744d5d205ae4671797742cedde897/wiki/images/DECO3500%20storyboard%20inforgrahic2.png)
 ![](https://github.com/UQdeco3500/CapableU/blob/5e0521bb6e1744d5d205ae4671797742cedde897/wiki/images/deco3500%20inforgraphic%202.png)
+
+## INFOGRAPHIC #3
+![](https://github.com/UQdeco3500/CapableU/blob/5e0521bb6e1744d5d205ae4671797742cedde897/wiki/images/inforgraphic%203.png)
