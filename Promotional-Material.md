@@ -2,11 +2,15 @@ Insert all graphics and promo content
 ## Pitch
 Living in a share house and feeling alone is not an uncommon feeling. We wanted to look closely at the relationship between food and socialisation in that shared living environment. What we found was that people were missing their sense of 'belonging'.
 
+## CAPABLE-U POSTER #
+![](https://github.com/UQdeco3500/CapableU/blob/bea906fd3a27e4ee9a50b2f9eb98a638de0ceeab/wiki/images/deco%203500%20poster%20.png)
 ## BOOKLET #
 ![](https://github.com/UQdeco3500/CapableU/blob/8aa03dbda549850d8ff45c4c29cefaf395e24344/wiki/images/Booklet%20page%201.png)
 
 ![](https://github.com/UQdeco3500/CapableU/blob/8aa03dbda549850d8ff45c4c29cefaf395e24344/wiki/images/Booklet%20page%202.png)
 
+## INFOGRAPHIC #1
+![](https://github.com/UQdeco3500/CapableU/blob/70344b18fb3892a890f61c482f73b2dea58449de/wiki/images/inforgraphic%201%20data.jpg)
 ## INFOGRAPHIC #2 
 Scenario:
 
@@ -22,3 +26,6 @@ Scenario:
 ## INFOGRAPHIC #3
 
 ![](https://github.com/UQdeco3500/CapableU/blob/5e0521bb6e1744d5d205ae4671797742cedde897/wiki/images/inforgraphic%203.png)
+
+## INFOGRAPHIC #4
+![](https://github.com/UQdeco3500/CapableU/blob/70344b18fb3892a890f61c482f73b2dea58449de/wiki/images/inforgraphic%204%20user%20guide.jpg)
