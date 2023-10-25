@@ -30,7 +30,7 @@ CapableU is a piece of technology born out of the way many students who have rec
 
 As a part of our initial proposal, we went into some academic literature review based on articles compiled by earlier teams in the semester. We focused our research on defining our domain and problem space.
 
-## User
+## User Testing
 > We conducted a range of user research. Initially we conducted user research to find our key user and their core values. We continuously sought feedback from our users in regards to our prototype and ensuring we were designing something useful for them. 
 > We conducted user interviews, with the goal of gaining insight into our users needs and wants which would ultimately shape our domain and design direction. From these interviews, we learned that the dynamics within shared living environments varied to a higher degree than we had thought. Some households were very social and seemed very receptive to our design idea, others however were much more anti-social and presented a number of issues we hadn't considered. We also learned that there was a very broad range of concerns around cooking and things people wanted to learn.
 > From our initial interviews we created user profiles and personas, narrowing down our key users to create a niche design space for us to work within. 
